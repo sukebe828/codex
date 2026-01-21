@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>清雪櫃｜今晚煮乜</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="app-header">
+      <div>
+        <h1>清雪櫃｜今晚煮乜</h1>
+        <p>先用快到期食材，3 個最易煮的方案即刻出。</p>
+      </div>
+      <nav class="app-nav">
+        <button data-view="home" class="nav-button is-active">首頁</button>
+        <button data-view="pantry" class="nav-button">雪櫃</button>
+        <button data-view="history" class="nav-button">歷史</button>
+      </nav>
+    </header>
+
+    <main>
+      <section id="view-home" class="view is-active">
+        <div class="card">
+          <h2>快到期食材</h2>
+          <div class="chips" id="expiring-chips"></div>
+          <p class="subtle">提示：3 日內會顯示紅色，7 日內顯示橙色。</p>
+        </div>
+
+        <div class="card">
+          <h2>清雪櫃設定</h2>
+          <form id="constraints-form" class="form-grid">
+            <label>
+              份量
+              <input type="number" name="servings" min="1" value="2" />
+            </label>
+            <label>
+              時間上限
+              <select name="time_limit_min">
+                <option value="15">15 分鐘</option>
+                <option value="30" selected>30 分鐘</option>
+                <option value="45">45 分鐘</option>
+              </select>
+            </label>
+            <label class="toggle">
+              <input type="checkbox" name="one_pan_preference" checked />
+              一個鍋優先
+            </label>
+            <fieldset class="fieldset">
+              <legend>飲食偏好</legend>
+              <label class="toggle">
+                <input type="checkbox" name="dietary_vegetarian" />
+                素菜
+              </label>
+              <label class="toggle">
+                <input type="checkbox" name="dietary_no_pork" />
+                無豬
+              </label>
+              <label class="toggle">
+                <input type="checkbox" name="dietary_no_dairy" />
+                無奶
+              </label>
+            </fieldset>
+            <label>
+              避免食材（逗號分隔）
+              <input type="text" name="avoid_ingredients" placeholder="例如：蝦、辣椒" />
+            </label>
+          </form>
+          <div class="actions">
+            <button id="clear-fridge-button" class="primary">幫我清雪櫃</button>
+            <button id="reroll-button" class="ghost" disabled>再出 3 個</button>
+          </div>
+          <div id="recommendation-status" class="status"></div>
+        </div>
+
+        <section id="results" class="results"></section>
+      </section>
+
+      <section id="view-pantry" class="view">
+        <div class="card">
+          <h2>新增 / 編輯食材</h2>
+          <form id="pantry-form" class="form-grid">
+            <input type="hidden" name="id" />
+            <label>
+              名稱
+              <input type="text" name="name" required />
+            </label>
+            <label>
+              份量
+              <input type="text" name="qty" placeholder="例如：2" />
+            </label>
+            <label>
+              單位
+              <input type="text" name="unit" placeholder="例如：條 / 盒" />
+            </label>
+            <label>
+              分類
+              <select name="category">
+                <option value="">未分類</option>
+                <option value="veg">蔬菜</option>
+                <option value="meat">肉類</option>
+                <option value="dairy">奶蛋</option>
+                <option value="staple">主食</option>
+                <option value="sauce">醬料</option>
+                <option value="other">其他</option>
+              </select>
+            </label>
+            <label>
+              到期日
+              <input type="date" name="expires_on" />
+            </label>
+            <label>
+              優先度調整
+              <select name="priority_override">
+                <option value="0">不調整</option>
+                <option value="1">提早推薦</option>
+                <option value="-1">延後推薦</option>
+              </select>
+            </label>
+            <label class="toggle">
+              <input type="checkbox" name="avoid_recommend" />
+              不要推薦此食材
+            </label>
+          </form>
+          <div class="actions">
+            <button id="save-pantry" class="primary">儲存</button>
+            <button id="reset-pantry" class="ghost">清空</button>
+          </div>
+        </div>
+
+        <div class="card">
+          <h2>雪櫃清單</h2>
+          <div id="pantry-list" class="list"></div>
+        </div>
+      </section>
+
+      <section id="view-history" class="view">
+        <div class="card">
+          <h2>清雪櫃紀錄</h2>
+          <div id="history-list" class="list"></div>
+        </div>
+      </section>
+
+      <section id="view-recipe" class="view">
+        <div class="card">
+          <button id="back-to-results" class="ghost">← 返回結果</button>
+          <div id="recipe-detail"></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="app-footer">
+      <span>版本 cooktonight.v1・JSON 嚴格輸出</span>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>
