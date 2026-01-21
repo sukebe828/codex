@@ -1,0 +1,26 @@
+{
+  "items": [
+    {
+      "id": "video123",
+      "snippet": {
+        "title": "AI breakthrough explained",
+        "channelTitle": "AI Channel",
+        "publishedAt": "2024-03-01T08:00:00Z"
+      },
+      "statistics": {
+        "viewCount": "36000"
+      }
+    },
+    {
+      "id": "video456",
+      "snippet": {
+        "title": "ChatGPT tips and tricks",
+        "channelTitle": "Productivity Lab",
+        "publishedAt": "2024-03-01T10:00:00Z"
+      },
+      "statistics": {
+        "viewCount": "12000"
+      }
+    }
+  ]
+}
