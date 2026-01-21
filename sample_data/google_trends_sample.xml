@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:ht="http://www.google.com/trends/hottrends">
+  <channel>
+    <title>Daily Trends</title>
+    <item>
+      <title>OpenAI ChatGPT updates</title>
+      <pubDate>Fri, 01 Mar 2024 10:00:00 GMT</pubDate>
+      <link>https://trends.google.com/trends/explore?q=OpenAI%20ChatGPT</link>
+      <ht:approx_traffic>200K+</ht:approx_traffic>
+      <ht:news_item>
+        <ht:news_item_title>OpenAI announces new features</ht:news_item_title>
+        <ht:news_item_snippet>Highlights from the latest release.</ht:news_item_snippet>
+        <ht:news_item_url>https://example.com/openai-news</ht:news_item_url>
+        <ht:news_item_source>Example News</ht:news_item_source>
+      </ht:news_item>
+    </item>
+    <item>
+      <title>AI regulation talks</title>
+      <pubDate>Fri, 01 Mar 2024 09:30:00 GMT</pubDate>
+      <link>https://trends.google.com/trends/explore?q=AI%20regulation</link>
+      <ht:approx_traffic>50K+</ht:approx_traffic>
+      <ht:news_item>
+        <ht:news_item_title>Policy makers discuss AI safety</ht:news_item_title>
+        <ht:news_item_snippet>New framework proposals emerge.</ht:news_item_snippet>
+        <ht:news_item_url>https://example.com/ai-policy</ht:news_item_url>
+        <ht:news_item_source>Policy Daily</ht:news_item_source>
+      </ht:news_item>
+      <ht:news_item>
+        <ht:news_item_title>Industry reacts to AI rules</ht:news_item_title>
+        <ht:news_item_snippet>Executives weigh in on compliance.</ht:news_item_snippet>
+        <ht:news_item_url>https://example.com/industry-reacts</ht:news_item_url>
+        <ht:news_item_source>Tech Journal</ht:news_item_source>
+      </ht:news_item>
+    </item>
+  </channel>
+</rss>

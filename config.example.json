@@ -1,0 +1,13 @@
+{
+  "geo": "US",
+  "limit": 20,
+  "keywords": ["ai", "openai", "chatgpt"],
+  "minTraffic": 50000,
+  "youtube": {
+    "enabled": false,
+    "region": "US",
+    "maxResults": 25,
+    "hours": 72,
+    "category": ""
+  }
+}
